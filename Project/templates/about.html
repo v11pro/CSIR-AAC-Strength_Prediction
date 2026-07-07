@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Project</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            🏗 AAC AI
+        </div>
+
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about" class="active">About</a></li>
+            <li><a href="/calculation">Calculation</a></li>
+            <li><a href="/features">Features</a></li>
+            <li><a href="/alterdata">Alter Data</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <div class="about-container">
+
+        <!-- HERO -->
+        <section class="about-hero">
+
+            <h1>About the Project</h1>
+
+            <p>
+                Identification of Parameters Governing Strength Development
+                in Alkali Activated Concrete Through Artificial Intelligence
+            </p>
+
+        </section>
+
+        <!-- GEOPOLYMER CONCRETE -->
+        <section class="about-card">
+
+            <h2>What is Geopolymer Concrete?</h2>
+
+            <p>
+                Geopolymer Concrete (GPC), also known as Alkali Activated Concrete (AAC),
+                is an eco-friendly alternative to Ordinary Portland Cement (OPC) concrete.
+                Instead of cement, industrial by-products such as Fly Ash and Ground
+                Granulated Blast Furnace Slag (GGBS) are activated using alkaline solutions
+                like Sodium Hydroxide (NaOH) and Sodium Silicate (Na₂SiO₃).
+            </p>
+
+            <p>
+                The chemical reaction between aluminosilicate materials and alkaline
+                activators forms a strong geopolymeric binder capable of producing
+                high strength and durability while significantly reducing CO₂ emissions.
+            </p>
+
+        </section>
+
+        <!-- ADVANTAGES -->
+        <section class="about-card">
+
+            <h2>Advantages of Geopolymer Concrete</h2>
+
+            <ul>
+
+                <li>✔ Reduces carbon emissions by up to 80%.</li>
+
+                <li>✔ Utilizes industrial waste materials effectively.</li>
+
+                <li>✔ Higher resistance to chemical attack.</li>
+
+                <li>✔ Improved durability and fire resistance.</li>
+
+                <li>✔ Reduced environmental impact.</li>
+
+                <li>✔ Sustainable construction material.</li>
+
+            </ul>
+
+        </section>
+
+        <!-- PROJECT OBJECTIVE -->
+        <section class="about-card">
+
+            <h2>Project Objective</h2>
+
+            <p>
+                The primary objective of this project is to identify the key
+                parameters governing strength development in Alkali Activated
+                Concrete using Artificial Intelligence techniques.
+            </p>
+
+            <p>
+                By analyzing experimental AAC datasets, the AI model predicts
+                concrete properties based on mix design parameters and assists
+                researchers in optimizing concrete performance.
+            </p>
+
+        </section>
+
+        <!-- AI MODEL -->
+        <section class="about-card">
+
+            <h2>Artificial Intelligence Model</h2>
+
+            <p>
+                This system uses Support Vector Regression (SVR), a machine
+                learning algorithm capable of modelling complex nonlinear
+                relationships between AAC mix parameters and concrete properties.
+            </p>
+
+            <h3>Why SVR?</h3>
+
+            <ul>
+
+                <li>Handles nonlinear data effectively.</li>
+
+                <li>Performs well on medium-sized datasets.</li>
+
+                <li>Provides stable and reliable predictions.</li>
+
+                <li>Less prone to overfitting.</li>
+
+                <li>Suitable for engineering applications.</li>
+
+            </ul>
+
+        </section>
+
+        <!-- PARAMETERS -->
+       
+        <section class="about-card">
+            <h2>Parameters Used in the Project</h2>
+            <p>
+                The parameters that are used to predict the strength of the concrete are:
+            </p>
+            <ul>
+                <li>Fly Ash</li>
+            </ul>
+            <ul>
+                <li>GGBS</li>
+            </ul>
+            <ul>
+                <li>NaOH</li>
+            </ul>
+            <ul>
+                <li>Na₂SiO₃</li>
+            </ul>
+            <ul>
+                <li>Aggregates</li>
+            </ul>
+            <ul>
+                <li>Water-Solid Ratio</li>
+            </ul>
+            <ul>
+                <li>Molarity</li>
+            </ul>
+        </section>
+        <!-- USER MANUAL -->
+        <section class="about-card">
+
+            <h2>User Manual</h2>
+
+            <ol>
+
+                <li>
+                    Navigate to the Calculation page.
+                </li>
+
+                <li>
+                    Enter the AAC mix design parameters.
+                </li>
+
+                <li>
+                    Provide values for Fly Ash, GGBS, NaOH,
+                    Na₂SiO₃, aggregates, water-solid ratio,
+                    and molarity.
+                </li>
+
+                <li>
+                    Click the Predict button.
+                </li>
+
+                <li>
+                    The SVR model will analyze the mix.
+                </li>
+
+                <li>
+                    Predicted compressive strength and density
+                    will be displayed instantly.
+                </li>
+
+                <li>
+                    Researchers can compare multiple mixes
+                    and identify governing parameters.
+                </li>
+
+            </ol>
+
+        </section>
+
+        <!-- CONCLUSION -->
+        <section class="about-card">
+
+            <h2>Conclusion</h2>
+
+            <p>
+                This AI-based system provides an intelligent framework
+                for predicting the performance of Alkali Activated
+                Concrete using machine learning. The platform assists
+                researchers and engineers in understanding the influence
+                of mix design parameters and supports sustainable
+                construction practices.
+            </p>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
